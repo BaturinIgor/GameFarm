@@ -1531,6 +1531,8 @@
  "scene.storage": "Magazzino",
  "settings.battery": "Risparmio batteria",
  "settings.battery.hint": "30 fotogrammi invece di 60: il telefono scalda meno",
+ "settings.analytics": "Statistiche anonime",
+ "settings.analytics.hint": "Aiuta a migliorare il gioco: livelli, schermate e acquisti, senza nome né ID pubblicitario.",
  "settings.dialogs": "Dialoghi degli abitanti",
  "settings.dialogs.hint": "Finestre con le storie degli abitanti. Se disattivati, le missioni della storia restano.",
  "settings.language": "Lingua",

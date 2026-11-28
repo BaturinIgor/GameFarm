@@ -19,6 +19,7 @@ on:
       - "tools/make_splash.py"
       - "tools/build_inappstore.sh"
       - "tools/fetch_admob.sh"
+      - "tools/analytics/**"
       - ".github/workflows/ios-godot.yml"
   workflow_dispatch:
     inputs:
@@ -108,20 +109,23 @@ jobs:
           "$HOME/godot-bin/Godot.app/Contents/MacOS/Godot" --version
           xcodebuild -version
 
-      # Плагин покупок App Store (godot-ios-plugins/inappstore), собирается под эту версию Godot
+      # Плагин покупок App Store (godot-ios-plugins/inappstore) и наш плагин статистики HHAnalytics
+      # (tools/analytics/godot_plugin), собираются под эту версию Godot
       - name: Cache InAppStore plugin
         id: cache-iap
         uses: actions/cache@v4
         with:
-          path: ~/inappstore
-          key: inappstore-${{ env.GODOT_VERSION }}-${{ hashFiles('tools/build_inappstore.sh') }}-v1
+          path: |
+            ~/inappstore
+            ~/hh_analytics
+          key: inappstore-${{ env.GODOT_VERSION }}-${{ hashFiles('tools/build_inappstore.sh', 'tools/analytics/godot_plugin/**') }}-v2
 
       - name: Build InAppStore plugin
         if: steps.cache-iap.outputs.cache-hit != 'true'
         timeout-minutes: 30
         run: |
           set -o pipefail
-          bash tools/build_inappstore.sh "$HOME/inappstore" 2>&1 | tee iap.log | tail -80
+          bash tools/build_inappstore.sh "$HOME/inappstore" "$HOME/hh_analytics" 2>&1 | tee iap.log | tail -80
 
       - name: Install InAppStore plugin
         run: |
@@ -151,6 +155,22 @@ jobs:
           rm -rf godot/ios/plugins/admob
           cp -R "$HOME/admob" godot/ios/plugins/admob
           cat godot/ios/plugins/admob/admob.gdip | head -30
+
+      # Статистика: Google Analytics for Firebase. GoogleService-Info.plist (секрет GOOGLE_SERVICE_INFO_PLIST)
+      # кладётся только в сборку для App Store; плагин и сам молчит в TestFlight (tools/analytics/README.md)
+      - name: Cache Firebase SDK
+        uses: actions/cache@v4
+        with:
+          path: ~/firebase-sdk
+          key: firebase-sdk-${{ hashFiles('tools/analytics/install_firebase.sh') }}-v1
+
+      - name: Install Analytics
+        env:
+          GOOGLE_SERVICE_INFO_PLIST: ${{ secrets.GOOGLE_SERVICE_INFO_PLIST }}
+          WITH_CONFIG: ${{ inputs.appstore && '1' || '0' }}
+        run: |
+          set -o pipefail
+          bash tools/analytics/install_firebase.sh godot/ios/plugins/analytics "$HOME/hh_analytics" "$HOME/firebase-sdk" 2>&1 | tee analytics.log | tail -60
 
       - name: Import project
         timeout-minutes: 10
@@ -202,6 +222,7 @@ jobs:
           test -d build-ios/HarvestHollow.xcodeproj || { echo "::error::Godot did not export the Xcode project"; exit 1; }
           grep -q "inappstore" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::Плагин InAppStore не попал в проект"; exit 1; }
           grep -q "GoogleMobileAds" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::AdMob не попал в проект"; exit 1; }
+          grep -q "FirebaseAnalytics" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::Статистика (Firebase) не попала в проект"; exit 1; }
           (cd build-ios && zip -qry ../HarvestHollow-xcode.zip .)
 
       # Проект Xcode до сборки: его открывают на Маке, подписывают своей командой и отправляют в App Store
@@ -366,7 +387,7 @@ jobs:
         run: |
           L="$RUNNER_TEMP/ci-logs"
           rm -rf "$L" && mkdir -p "$L"
-          cp prepare.log appstore.log iap.log admob.log import.log check.log tests.log export.log errors.txt app.txt "$L/" 2>/dev/null || true
+          cp prepare.log appstore.log iap.log admob.log analytics.log import.log check.log tests.log export.log errors.txt app.txt "$L/" 2>/dev/null || true
           if [ -f build.log ]; then
             tail -400 build.log > "$L/build_tail.txt"
             [ "$(wc -c < build.log)" -lt 20000000 ] && cp build.log "$L/"

@@ -1531,6 +1531,8 @@
  "scene.storage": "Armazém",
  "settings.battery": "Economia de bateria",
  "settings.battery.hint": "30 quadros em vez de 60: o celular esquenta menos",
+ "settings.analytics": "Estatísticas anônimas",
+ "settings.analytics.hint": "Ajuda a melhorar o jogo: níveis, telas e compras, sem seu nome nem ID de publicidade.",
  "settings.dialogs": "Diálogos dos moradores",
  "settings.dialogs.hint": "Janelas com as histórias dos moradores. Desligados, as tarefas da história continuam.",
  "settings.language": "Idioma",

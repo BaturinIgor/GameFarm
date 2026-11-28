@@ -1531,6 +1531,8 @@
  "scene.storage": "Depo",
  "settings.battery": "Pil tasarrufu",
  "settings.battery.hint": "60 yerine 30 kare: Telefon daha az ısınır",
+ "settings.analytics": "Anonim istatistikler",
+ "settings.analytics.hint": "Oyunu geliştirmeye yardımcı olur: seviyeler, ekranlar ve satın almalar; adın ve reklam kimliğin olmadan.",
  "settings.dialogs": "Köylü diyalogları",
  "settings.dialogs.hint": "Köylülerin hikâyelerini gösteren pencereler. Kapalıyken hikâye görevleri kalır.",
  "settings.language": "Dil",

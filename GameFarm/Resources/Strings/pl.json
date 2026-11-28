@@ -1531,6 +1531,8 @@
  "scene.storage": "Magazyn",
  "settings.battery": "Oszczędzanie baterii",
  "settings.battery.hint": "30 klatek zamiast 60: telefon mniej się grzeje",
+ "settings.analytics": "Anonimowe statystyki",
+ "settings.analytics.hint": "Pomagają ulepszać grę: poziomy, ekrany i zakupy, bez imienia i identyfikatora reklamowego.",
  "settings.dialogs": "Dialogi mieszkańców",
  "settings.dialogs.hint": "Okna z historiami mieszkańców. Po wyłączeniu zadania fabularne zostają.",
  "settings.language": "Język",

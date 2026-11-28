@@ -1531,6 +1531,8 @@
  "scene.storage": "Lager",
  "settings.battery": "Akku sparen",
  "settings.battery.hint": "30 statt 60 Bilder pro Sekunde: Das Handy bleibt kühler",
+ "settings.analytics": "Anonyme Statistik",
+ "settings.analytics.hint": "Hilft, das Spiel zu verbessern: Stufen, Bildschirme und Käufe, ohne Namen oder Werbe-ID.",
  "settings.dialogs": "Dialoge der Dorfbewohner",
  "settings.dialogs.hint": "Fenster mit den Geschichten der Bewohner. Ausgeschaltet bleiben die Story-Aufgaben.",
  "settings.language": "Sprache",

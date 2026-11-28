@@ -1531,6 +1531,8 @@
  "scene.storage": "Склад",
  "settings.battery": "Экономия батареи",
  "settings.battery.hint": "30 кадров вместо 60: телефон меньше греется",
+ "settings.analytics": "Анонимная статистика",
+ "settings.analytics.hint": "Помогает улучшать игру: уровни, экраны и покупки, без имени и рекламного ID.",
  "settings.dialogs": "Диалоги жителей",
  "settings.dialogs.hint": "Окна с историями жителей. Если выключить, задания сюжета останутся.",
  "settings.language": "Язык",

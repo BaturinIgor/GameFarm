@@ -1531,6 +1531,8 @@
  "scene.storage": "倉庫",
  "settings.battery": "バッテリー節約",
  "settings.battery.hint": "60フレームではなく30フレーム：スマホが熱くなりにくいよ",
+ "settings.analytics": "匿名の統計",
+ "settings.analytics.hint": "ゲーム改善に役立ちます：レベル、画面、購入のみ。名前や広告IDは送りません。",
  "settings.dialogs": "村人の会話",
  "settings.dialogs.hint": "村人の物語の画面です。オフでもストーリーの課題は残ります。",
  "settings.language": "言語",

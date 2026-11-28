@@ -1531,6 +1531,8 @@
  "scene.storage": "창고",
  "settings.battery": "배터리 절약",
  "settings.battery.hint": "60프레임 대신 30프레임: 폰이 덜 뜨거워져",
+ "settings.analytics": "익명 통계",
+ "settings.analytics.hint": "게임 개선에 도움이 돼요: 레벨, 화면, 구매만 보내고 이름과 광고 ID는 보내지 않아요.",
  "settings.dialogs": "주민 대화",
  "settings.dialogs.hint": "주민 이야기 창이에요. 꺼도 스토리 임무는 남아요.",
  "settings.language": "언어",

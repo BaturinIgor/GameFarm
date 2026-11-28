@@ -1531,6 +1531,8 @@
  "scene.storage": "倉庫",
  "settings.battery": "省電模式",
  "settings.battery.hint": "30 幀取代 60 幀：手機比較不會發燙",
+ "settings.analytics": "匿名統計",
+ "settings.analytics.hint": "幫助改進遊戲：等級、畫面和購買，不含你的名字和廣告識別碼。",
  "settings.dialogs": "村民對話",
  "settings.dialogs.hint": "村民故事視窗。關閉後劇情任務仍保留。",
  "settings.language": "語言",

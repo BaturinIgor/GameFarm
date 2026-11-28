@@ -1531,6 +1531,8 @@
  "scene.storage": "Entrepôt",
  "settings.battery": "Économie de batterie",
  "settings.battery.hint": "30 images au lieu de 60 : le téléphone chauffe moins",
+ "settings.analytics": "Statistiques anonymes",
+ "settings.analytics.hint": "Aide à améliorer le jeu : niveaux, écrans et achats, sans votre nom ni identifiant publicitaire.",
  "settings.dialogs": "Dialogues des villageois",
  "settings.dialogs.hint": "Fenêtres avec les histoires des villageois. Désactivées, les quêtes de l'histoire restent.",
  "settings.language": "Langue",

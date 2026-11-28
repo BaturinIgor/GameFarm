@@ -1531,6 +1531,8 @@
  "scene.storage": "Storage",
  "settings.battery": "Battery saver",
  "settings.battery.hint": "30 instead of 60 frames: the phone stays cooler",
+ "settings.analytics": "Anonymous statistics",
+ "settings.analytics.hint": "Helps improve the game: levels, screens and purchases, without your name or ads ID.",
  "settings.dialogs": "Villager dialogues",
  "settings.dialogs.hint": "Windows with villagers' stories. When off, story tasks stay.",
  "settings.language": "Language",

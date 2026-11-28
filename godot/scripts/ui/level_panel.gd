@@ -502,6 +502,10 @@ func _settings() -> void:
 		func(on: bool) -> void: Settings.set_value("dialogs", on)))
 	game.add_child(_switch_row(L.t("settings.battery"), L.t("settings.battery.hint"), Sound.battery_saver,
 		func(on: bool) -> void: Sound.battery_saver = on))
+	# Статистика: выключатель есть только там, где она работает (версия из App Store)
+	if Analytics.available():
+		game.add_child(_switch_row(L.t("settings.analytics"), L.t("settings.analytics.hint"), Settings.analytics(),
+			func(on: bool) -> void: Analytics.set_enabled(on)))
 	# Внешний вид
 	section_title(L.t("settings.section.look"))
 	var look := card()

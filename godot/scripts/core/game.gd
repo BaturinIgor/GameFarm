@@ -84,6 +84,8 @@ func _ready() -> void:
 	Store.setup(self)
 	# Реклама за награду (на iOS с плагином AdMob): согласие, запуск SDK, первый ролик
 	Ads.setup(self)
+	# Статистика (только версия из App Store, плагин HHAnalytics)
+	Analytics.setup(self)
 
 
 func emit_event(name: String, data := {}) -> void:

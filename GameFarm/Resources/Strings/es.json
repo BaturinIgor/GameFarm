@@ -1531,6 +1531,8 @@
  "scene.storage": "Almacén",
  "settings.battery": "Ahorro de batería",
  "settings.battery.hint": "30 fotogramas en vez de 60: el teléfono se calienta menos",
+ "settings.analytics": "Estadísticas anónimas",
+ "settings.analytics.hint": "Ayuda a mejorar el juego: niveles, pantallas y compras, sin tu nombre ni ID de publicidad.",
  "settings.dialogs": "Diálogos de vecinos",
  "settings.dialogs.hint": "Ventanas con historias de los vecinos. Si se desactivan, las tareas de la historia siguen.",
  "settings.language": "Idioma",

@@ -1531,6 +1531,8 @@
  "scene.storage": "โกดัง",
  "settings.battery": "ประหยัดแบตเตอรี่",
  "settings.battery.hint": "30 เฟรมแทน 60: มือถือร้อนน้อยลง",
+ "settings.analytics": "สถิติแบบไม่ระบุตัวตน",
+ "settings.analytics.hint": "ช่วยปรับปรุงเกม: เลเวล หน้าจอ และการซื้อ โดยไม่มีชื่อหรือ ID โฆษณา",
  "settings.dialogs": "บทสนทนาชาวบ้าน",
  "settings.dialogs.hint": "หน้าต่างเรื่องราวของชาวบ้าน ถ้าปิด ภารกิจเนื้อเรื่องยังอยู่",
  "settings.language": "ภาษา",

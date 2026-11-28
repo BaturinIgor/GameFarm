@@ -1,11 +1,15 @@
 #!/bin/bash
 # Собирает плагин InAppStore (StoreKit) из godot-ios-plugins под Godot $GODOT_VERSION для iPhone (arm64,
 # release) и кладёт inappstore.xcframework и inappstore.gdip в папку $1. Нужен macOS с Xcode.
-# В ios-godot.yml результат кэшируется: пересобирается только при смене версии Godot или этого файла.
+# С папкой $2 там же собирает наш плагин статистики (tools/analytics/godot_plugin, синглтон HHAnalytics)
+# в $2/hh_analytics.xcframework: ему нужны те же заголовки движка.
+# В ios-godot.yml результат кэшируется: пересобирается только при смене версии Godot, этого файла или плагина.
 set -e -o pipefail
 
 OUT="$1"
-[ -n "$OUT" ] || { echo "usage: $0 <out dir>"; exit 2; }
+ANALYTICS_OUT="${2:-}"
+[ -n "$OUT" ] || { echo "usage: $0 <out dir> [analytics out dir]"; exit 2; }
+ANALYTICS_SRC="$(cd "$(dirname "$0")" && pwd)/analytics/godot_plugin"
 V="${GODOT_VERSION:-4.5.1}"
 PLUGINS_SHA="caafb2c7fbfb5c72a64f163c76449274fa49abaa"
 W="${RUNNER_TEMP:-/tmp}/inappstore-build"
@@ -55,3 +59,17 @@ rm -rf "$OUT/inappstore.xcframework"
 xcodebuild -create-xcframework -library "$LIB" -output "$OUT/inappstore.xcframework"
 cp plugins/inappstore/inappstore.gdip "$OUT/"
 ls -laR "$OUT"
+
+if [ -n "$ANALYTICS_OUT" ]; then
+  mkdir -p plugins/hh_analytics
+  cp "$ANALYTICS_SRC"/*.h "$ANALYTICS_SRC"/*.mm "$ANALYTICS_SRC"/*.cpp plugins/hh_analytics/
+  perl -pi -e "s/'photo_picker'\]/'photo_picker', 'hh_analytics']/" SConstruct
+  grep -q "'hh_analytics'" SConstruct || { echo "::error::Не удалось добавить плагин статистики в SConstruct"; exit 1; }
+  scons target=release arch=arm64 plugin=hh_analytics version=4.0
+  LIB=$(ls bin/*hh_analytics*.arm64-ios.release.a | head -1)
+  [ -f "$LIB" ] || { echo "::error::Библиотека плагина статистики не собрана"; ls -la bin; exit 1; }
+  mkdir -p "$ANALYTICS_OUT"
+  rm -rf "$ANALYTICS_OUT/hh_analytics.xcframework"
+  xcodebuild -create-xcframework -library "$LIB" -output "$ANALYTICS_OUT/hh_analytics.xcframework"
+  ls -laR "$ANALYTICS_OUT"
+fi

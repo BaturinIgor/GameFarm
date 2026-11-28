@@ -1531,6 +1531,8 @@
  "scene.storage": "गोदाम",
  "settings.battery": "बैटरी बचाओ",
  "settings.battery.hint": "60 की जगह 30 फ़्रेम: फ़ोन कम गर्म होता है",
+ "settings.analytics": "गुमनाम आंकड़े",
+ "settings.analytics.hint": "गेम बेहतर बनाने में मदद: लेवल, स्क्रीन और खरीदारी, आपके नाम या विज्ञापन ID के बिना.",
  "settings.dialogs": "गाँववालों के संवाद",
  "settings.dialogs.hint": "गाँववालों की कहानियों वाली खिड़कियाँ। बंद करने पर कहानी के काम बने रहेंगे।",
  "settings.language": "भाषा",
