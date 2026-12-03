@@ -1,0 +1,17 @@
+[config]
+name="AppShare"
+binary="appshare.xcframework"
+
+initialization="register_appshare_types"
+deinitialization="unregister_appshare_types"
+
+[dependencies]
+linked=[]
+embedded=[]
+system=["StoreKit.framework", "UIKit.framework"]
+
+capabilities=[]
+
+files=[]
+
+[plist]

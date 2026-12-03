@@ -746,6 +746,7 @@ func open_window(w: Control) -> void:
 			(w as Sheet).nav_sub = where[1]
 	_window = w
 	root.add_child(w)
+	Analytics.screen(Analytics.screen_name(w))
 	# Подсказки поверх окна: иначе, например, «Покупки восстановлены» пряталось под магазином
 	root.move_child(_toasts, -1)
 	Sound.set_window_open(true)
@@ -772,6 +773,7 @@ func has_window() -> bool:
 func close_window() -> void:
 	if _window != null and is_instance_valid(_window):
 		_window.queue_free()
+		Analytics.screen(Analytics.WORLD)
 	_window = null
 	Sound.set_window_open(false)
 

@@ -538,6 +538,14 @@ func _settings() -> void:
 				Settings.set_value("notify", on)
 				if on and Notify.status() == 0:
 					Engine.get_singleton("LocalNotify").request_permission()))
+	# Статистика: выключатель есть только там, где она работает (версия из App Store)
+	if Analytics.available():
+		game.add_child(_switch_row(L.t("settings.analytics"), L.t("settings.analytics.hint"), Settings.analytics(),
+			func(on: bool) -> void: Analytics.set_enabled(on)))
+	# Рассказать друзьям: меню «Поделиться» со ссылкой на App Store (только на iOS с плагином)
+	if Social.LIVE:
+		game.add_child(_divider())
+		_share_row(game)
 	# Game Center: достижения и таблицы лидеров (только на iOS с плагином)
 	if GCenter.LIVE:
 		game.add_child(_divider())
@@ -583,6 +591,20 @@ func _game_center_row(c: VBoxContainer) -> void:
 		var view: String = v[0]
 		b.pressed.connect(func() -> void: GCenter.show(view))
 		row.add_child(b)
+
+
+func _share_row(c: VBoxContainer) -> void:
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 6)
+	c.add_child(row)
+	var l := UiKit.label(L.t("share.app"), 14)
+	l.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	l.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	row.add_child(l)
+	var b := UiKit.button(L.t("share.button"), "green", 13, true)
+	b.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	b.pressed.connect(Social.share_app)
+	row.add_child(b)
 
 
 ## Что лежит в iCloud и кнопка загрузить оттуда.

@@ -27,6 +27,11 @@ static func dialogs() -> bool:
 	return _flag("dialogs", true)
 
 
+## Анонимная статистика (Analytics, только версия из App Store). Включена, пока игрок не выключит.
+static func analytics() -> bool:
+	return _flag("analytics", true)
+
+
 ## Примерка украшения из магазина (CosmeticPreview): какое и до какого времени (секунды с запуска).
 static var preview_id := ""
 static var preview_until := 0.0
