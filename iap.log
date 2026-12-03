@@ -1,0 +1,307 @@
+::warning::`$HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK` is set: not checking for outdated%0Adependents or dependents with broken linkage!%0A
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest scons (4.11.1)
+[32m==>[0m [1mFetching downloads for: [32mscons[39m[0m
+✔︎ Bottle scons (4.11.1)
+scons: Reading SConscript files ...
+scons: done reading SConscript files.
+scons: Building targets ...
+g++ -o plugins/inappstore/in_app_store_module.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/inappstore/in_app_store_module.cpp
+g++ -o plugins/inappstore/in_app_store.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/inappstore/in_app_store.mm
+ar rc bin/libinappstore.arm64-ios.release.a plugins/inappstore/in_app_store_module.o plugins/inappstore/in_app_store.o
+ranlib bin/libinappstore.arm64-ios.release.a
+scons: done building targets.
+xcframework successfully written out to: /Users/runner/ios-plugins/inappstore/inappstore.xcframework
+scons: Reading SConscript files ...
+scons: done reading SConscript files.
+scons: Building targets ...
+g++ -o plugins/icloud/icloud_module.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/icloud/icloud_module.cpp
+g++ -o plugins/icloud/icloud.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/icloud/icloud.mm
+ar rc bin/libicloud.arm64-ios.release.a plugins/icloud/icloud_module.o plugins/icloud/icloud.o
+ranlib bin/libicloud.arm64-ios.release.a
+scons: done building targets.
+xcframework successfully written out to: /Users/runner/ios-plugins/icloud/icloud.xcframework
+scons: Reading SConscript files ...
+scons: done reading SConscript files.
+scons: Building targets ...
+g++ -o plugins/gamecenter/game_center_module.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/gamecenter/game_center_module.cpp
+g++ -o plugins/gamecenter/game_center.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/gamecenter/game_center.mm
+g++ -o plugins/gamecenter/game_center_delegate.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/gamecenter/game_center_delegate.mm
+ar rc bin/libgamecenter.arm64-ios.release.a plugins/gamecenter/game_center_module.o plugins/gamecenter/game_center.o plugins/gamecenter/game_center_delegate.o
+ranlib bin/libgamecenter.arm64-ios.release.a
+scons: done building targets.
+xcframework successfully written out to: /Users/runner/ios-plugins/gamecenter/gamecenter.xcframework
+scons: Reading SConscript files ...
+scons: done reading SConscript files.
+scons: Building targets ...
+g++ -o plugins/localnotify/localnotify_module.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/localnotify/localnotify_module.cpp
+g++ -o plugins/localnotify/localnotify.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/localnotify/localnotify.mm
+ar rc bin/liblocalnotify.arm64-ios.release.a plugins/localnotify/localnotify_module.o plugins/localnotify/localnotify.o
+ranlib bin/liblocalnotify.arm64-ios.release.a
+scons: done building targets.
+xcframework successfully written out to: /Users/runner/ios-plugins/localnotify/localnotify.xcframework
+scons: Reading SConscript files ...
+scons: done reading SConscript files.
+scons: Building targets ...
+g++ -o plugins/appshare/appshare_module.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/appshare/appshare_module.cpp
+g++ -o plugins/appshare/appshare.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/appshare/appshare.mm
+plugins/appshare/appshare.mm:19:8: warning: 'UIWindowScene' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   19 |  static UIWindowScene *active_scene() {
+      |         ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIWindowScene.h:21:12: note: 'UIWindowScene' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   21 |  @interface UIWindowScene : UIScene
+      |             ^
+plugins/appshare/appshare.mm:19:23: note: annotate 'active_scene' with an availability attribute to silence this warning [3]
+   19 |  static UIWindowScene *active_scene() {
+      |                        ^
+plugins/appshare/appshare.mm:20:7:{20:7-20:14}: warning: 'UIScene' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   20 |         for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
+      |               ^~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIScene.h:20:12: note: 'UIScene' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   20 |  @interface UIScene : UIResponder
+      |             ^
+plugins/appshare/appshare.mm:20:7:{20:7-20:14}: note: enclose 'UIScene' in an @available check to silence this warning [3]
+   20 |         for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
+      |               ^~~~~~~
+   21 |                 if ([scene isKindOfClass:[UIWindowScene class]] && scene.activationState == UISceneActivationStateForegroundActive) {
+      |  
+   22 |                         return (UIWindowScene *)scene;
+      |  
+   23 |                 }
+      |  
+   24 |         }
+      |           
+fix-it:"plugins/appshare/appshare.mm":{20:2-20:2}:"if (@available(iOS 13.0, *)) {\n\t    "
+fix-it:"plugins/appshare/appshare.mm":{24:3-24:3}:"\n\t} else {\n\t    // Fallback on earlier versions\n\t}"
+plugins/appshare/appshare.mm:20:59:{20:59-20:74}: warning: 'connectedScenes' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   20 |         for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
+      |                                                                   ^~~~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIApplication.h:170:50: note: 'connectedScenes' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+  170 |  @property(nonatomic, readonly) NSSet<UIScene *> *connectedScenes API_AVAILABLE(ios(13.0)) API_UNAVAILABLE(watchos);
+      |                                                   ^
+plugins/appshare/appshare.mm:20:59:{20:59-20:74}: note: enclose 'connectedScenes' in an @available check to silence this warning [3]
+   20 |         for (UIScene *scene in [UIApplication sharedApplication].connectedScenes) {
+      |                                                                   ^~~~~~~~~~~~~~~
+   21 |                 if ([scene isKindOfClass:[UIWindowScene class]] && scene.activationState == UISceneActivationStateForegroundActive) {
+      |  
+   22 |                         return (UIWindowScene *)scene;
+      |  
+   23 |                 }
+      |  
+   24 |         }
+      |           
+fix-it:"plugins/appshare/appshare.mm":{20:2-20:2}:"if (@available(iOS 13.0, *)) {\n\t    "
+fix-it:"plugins/appshare/appshare.mm":{24:3-24:3}:"\n\t} else {\n\t    // Fallback on earlier versions\n\t}"
+plugins/appshare/appshare.mm:21:29:{21:29-21:42}: warning: 'UIWindowScene' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   21 |                 if ([scene isKindOfClass:[UIWindowScene class]] && scene.activationState == UISceneActivationStateForegroundActive) {
+      |                                            ^~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIWindowScene.h:21:12: note: 'UIWindowScene' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   21 |  @interface UIWindowScene : UIScene
+      |             ^
+plugins/appshare/appshare.mm:21:29:{21:29-21:42}: note: enclose 'UIWindowScene' in an @available check to silence this warning [3]
+   21 |                 if ([scene isKindOfClass:[UIWindowScene class]] && scene.activationState == UISceneActivationStateForegroundActive) {
+      |                                            ^~~~~~~~~~~~~
+   22 |                         return (UIWindowScene *)scene;
+      |  
+   23 |                 }
+      |                   
+fix-it:"plugins/appshare/appshare.mm":{21:3-21:3}:"if (@available(iOS 13.0, *)) {\n\t\t    "
+fix-it:"plugins/appshare/appshare.mm":{23:4-23:4}:"\n\t\t} else {\n\t\t    // Fallback on earlier versions\n\t\t}"
+plugins/appshare/appshare.mm:21:79:{21:79-21:117}: warning: 'UISceneActivationStateForegroundActive' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   21 |                 if ([scene isKindOfClass:[UIWindowScene class]] && scene.activationState == UISceneActivationStateForegroundActive) {
+      |                                                                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UISceneDefinitions.h:12:28: note: 'UISceneActivationState' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   12 |  typedef NS_ENUM(NSInteger, UISceneActivationState) {
+      |                             ^
+plugins/appshare/appshare.mm:21:79:{21:79-21:117}: note: enclose 'UISceneActivationStateForegroundActive' in an @available check to silence this warning [3]
+   21 |                 if ([scene isKindOfClass:[UIWindowScene class]] && scene.activationState == UISceneActivationStateForegroundActive) {
+      |                                                                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   22 |                         return (UIWindowScene *)scene;
+      |  
+   23 |                 }
+      |                   
+fix-it:"plugins/appshare/appshare.mm":{21:3-21:3}:"if (@available(iOS 13.0, *)) {\n\t\t    "
+fix-it:"plugins/appshare/appshare.mm":{23:4-23:4}:"\n\t\t} else {\n\t\t    // Fallback on earlier versions\n\t\t}"
+plugins/appshare/appshare.mm:22:12:{22:12-22:25}: warning: 'UIWindowScene' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   22 |                         return (UIWindowScene *)scene;
+      |                                  ^~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIWindowScene.h:21:12: note: 'UIWindowScene' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   21 |  @interface UIWindowScene : UIScene
+      |             ^
+plugins/appshare/appshare.mm:22:12:{22:12-22:25}: note: enclose 'UIWindowScene' in an @available check to silence this warning [3]
+   22 |                         return (UIWindowScene *)scene;
+      |                                  ^~~~~~~~~~~~~         
+fix-it:"plugins/appshare/appshare.mm":{22:4-22:4}:"if (@available(iOS 13.0, *)) {\n\t\t\t    "
+fix-it:"plugins/appshare/appshare.mm":{22:34-22:34}:"\n\t\t\t} else {\n\t\t\t    // Fallback on earlier versions\n\t\t\t}"
+plugins/appshare/appshare.mm:30:2:{30:2-30:15}: warning: 'UIWindowScene' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   30 |         UIWindowScene *scene = active_scene();
+      |          ^~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIWindowScene.h:21:12: note: 'UIWindowScene' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   21 |  @interface UIWindowScene : UIScene
+      |             ^
+plugins/appshare/appshare.mm:30:2:{30:2-30:15}: note: enclose 'UIWindowScene' in an @available check to silence this warning [3]
+   30 |         UIWindowScene *scene = active_scene();
+      |          ^~~~~~~~~~~~~                         
+fix-it:"plugins/appshare/appshare.mm":{30:2-30:2}:"if (@available(iOS 13.0, *)) {\n\t    "
+fix-it:"plugins/appshare/appshare.mm":{30:40-30:40}:"\n\t} else {\n\t    // Fallback on earlier versions\n\t}"
+plugins/appshare/appshare.mm:52:3:{52:3-52:16}: warning: 'UIWindowScene' is only available on iOS 13.0 or newer [-Wunguarded-availability-new,3]
+   52 |                 UIWindowScene *scene = active_scene();
+      |                  ^~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIWindowScene.h:21:12: note: 'UIWindowScene' has been marked as being introduced in iOS 13.0 here, but the deployment target is iOS 12.0.0 [3]
+   21 |  @interface UIWindowScene : UIScene
+      |             ^
+plugins/appshare/appshare.mm:52:3:{52:3-52:16}: note: enclose 'UIWindowScene' in an @available check to silence this warning [3]
+   52 |                 UIWindowScene *scene = active_scene();
+      |                  ^~~~~~~~~~~~~                         
+fix-it:"plugins/appshare/appshare.mm":{52:3-52:3}:"if (@available(iOS 13.0, *)) {\n\t\t    "
+fix-it:"plugins/appshare/appshare.mm":{52:41-52:41}:"\n\t\t} else {\n\t\t    // Fallback on earlier versions\n\t\t}"
+plugins/appshare/appshare.mm:54:29:{54:29-54:56}: warning: 'requestReviewInScene:' is only available on iOS 14.0 or newer [-Wunguarded-availability-new,3]
+   54 |                         [SKStoreReviewController requestReviewInScene:scene];
+      |                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk/System/Library/Frameworks/StoreKit.framework/Headers/SKStoreReviewController.h:48:1: note: 'requestReviewInScene:' has been marked as being introduced in iOS 14.0 here, but the deployment target is iOS 12.0.0 [3]
+   48 |  + (void)requestReviewInScene:(UIWindowScene *)windowScene
+      |  ^
+plugins/appshare/appshare.mm:54:29:{54:29-54:56}: note: enclose 'requestReviewInScene:' in an @available check to silence this warning [3]
+   54 |                         [SKStoreReviewController requestReviewInScene:scene];
+      |                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~ 
+fix-it:"plugins/appshare/appshare.mm":{54:4-54:4}:"if (@available(iOS 14.0, *)) {\n\t\t\t    "
+fix-it:"plugins/appshare/appshare.mm":{54:57-54:57}:"\n\t\t\t} else {\n\t\t\t    // Fallback on earlier versions\n\t\t\t}"
+9 warnings generated.
+ar rc bin/libappshare.arm64-ios.release.a plugins/appshare/appshare_module.o plugins/appshare/appshare.o
+ranlib bin/libappshare.arm64-ios.release.a
+scons: done building targets.
+xcframework successfully written out to: /Users/runner/ios-plugins/appshare/appshare.xcframework
+total 0
+drwxr-xr-x   7 runner  staff   224 Dec  3 14:58 .
+drwxr-x---+ 42 runner  staff  1344 Dec  3 14:56 ..
+drwxr-xr-x   4 runner  staff   128 Dec  3 14:58 appshare
+drwxr-xr-x   4 runner  staff   128 Dec  3 14:57 gamecenter
+drwxr-xr-x   4 runner  staff   128 Dec  3 14:57 icloud
+drwxr-xr-x   4 runner  staff   128 Dec  3 14:57 inappstore
+drwxr-xr-x   4 runner  staff   128 Dec  3 14:57 localnotify
+
+/Users/runner/ios-plugins/appshare:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:58 .
+drwxr-xr-x  7 runner  staff  224 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  265 Dec  3 14:58 appshare.gdip
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:58 appshare.xcframework
+
+/Users/runner/ios-plugins/appshare/appshare.xcframework:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:58 .
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  731 Dec  3 14:58 Info.plist
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:58 ios-arm64
+
+/Users/runner/ios-plugins/appshare/appshare.xcframework/ios-arm64:
+total 96
+drwxr-xr-x  3 runner  staff     96 Dec  3 14:58 .
+drwxr-xr-x  4 runner  staff    128 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  49032 Dec  3 14:58 libappshare.arm64-ios.release.a
+
+/Users/runner/ios-plugins/gamecenter:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  7 runner  staff  224 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  262 Dec  3 14:57 gamecenter.gdip
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 gamecenter.xcframework
+
+/Users/runner/ios-plugins/gamecenter/gamecenter.xcframework:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  735 Dec  3 14:57 Info.plist
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:57 ios-arm64
+
+/Users/runner/ios-plugins/gamecenter/gamecenter.xcframework/ios-arm64:
+total 320
+drwxr-xr-x  3 runner  staff      96 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff     128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  161968 Dec  3 14:57 libgamecenter.arm64-ios.release.a
+
+/Users/runner/ios-plugins/icloud:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  7 runner  staff  224 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  218 Dec  3 14:57 icloud.gdip
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 icloud.xcframework
+
+/Users/runner/ios-plugins/icloud/icloud.xcframework:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  727 Dec  3 14:57 Info.plist
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:57 ios-arm64
+
+/Users/runner/ios-plugins/icloud/icloud.xcframework/ios-arm64:
+total 200
+drwxr-xr-x  3 runner  staff      96 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff     128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  102144 Dec  3 14:57 libicloud.arm64-ios.release.a
+
+/Users/runner/ios-plugins/inappstore:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  7 runner  staff  224 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  254 Dec  3 14:57 inappstore.gdip
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 inappstore.xcframework
+
+/Users/runner/ios-plugins/inappstore/inappstore.xcframework:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  735 Dec  3 14:57 Info.plist
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:57 ios-arm64
+
+/Users/runner/ios-plugins/inappstore/inappstore.xcframework/ios-arm64:
+total 320
+drwxr-xr-x  3 runner  staff      96 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff     128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  161008 Dec  3 14:57 libinappstore.arm64-ios.release.a
+
+/Users/runner/ios-plugins/localnotify:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  7 runner  staff  224 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  267 Dec  3 14:57 localnotify.gdip
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 localnotify.xcframework
+
+/Users/runner/ios-plugins/localnotify/localnotify.xcframework:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  737 Dec  3 14:57 Info.plist
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:57 ios-arm64
+
+/Users/runner/ios-plugins/localnotify/localnotify.xcframework/ios-arm64:
+total 112
+drwxr-xr-x  3 runner  staff     96 Dec  3 14:57 .
+drwxr-xr-x  4 runner  staff    128 Dec  3 14:57 ..
+-rw-r--r--  1 runner  staff  54160 Dec  3 14:57 liblocalnotify.arm64-ios.release.a
+scons: Reading SConscript files ...
+scons: done reading SConscript files.
+scons: Building targets ...
+g++ -o plugins/hh_analytics/hh_analytics_module.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/hh_analytics/hh_analytics_module.cpp
+g++ -o plugins/hh_analytics/hh_analytics.o -c -fomit-frame-pointer -O2 -ftree-vectorize -DNDEBUG -DNS_BLOCK_ASSERTIONS=1 -DVULKAN_ENABLED -std=gnu++17 -DNEED_LONG_INT -DLIBYUV_DISABLE_NEON -DIOS_ENABLED -DAPPLE_EMBEDDED_ENABLED -DTHREADS_ENABLED -DUNIX_ENABLED -DCOREAUDIO_ENABLED -fmodules -fcxx-modules -miphoneos-version-min=12.0 -fobjc-arc -fmessage-length=0 -fno-strict-aliasing -fdiagnostics-print-source-range-info -fdiagnostics-show-category=id -fdiagnostics-parseable-fixits -fpascal-strings -fblocks -fvisibility=hidden -MMD -MT dependencies -fno-exceptions -Wno-ambiguous-macro -Wall -Werror=return-type -arch arm64 -isysroot -stdlib=libc++ -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -DPTRCALL_ENABLED -I. -Igodot -Igodot/platform/ios plugins/hh_analytics/hh_analytics.mm
+ar rc bin/libhh_analytics.arm64-ios.release.a plugins/hh_analytics/hh_analytics_module.o plugins/hh_analytics/hh_analytics.o
+ranlib bin/libhh_analytics.arm64-ios.release.a
+scons: done building targets.
+xcframework successfully written out to: /Users/runner/hh_analytics/hh_analytics.xcframework
+total 0
+drwxr-xr-x   3 runner  staff    96 Dec  3 14:58 .
+drwxr-x---+ 43 runner  staff  1376 Dec  3 14:58 ..
+drwxr-xr-x   4 runner  staff   128 Dec  3 14:58 hh_analytics.xcframework
+
+/Users/runner/hh_analytics/hh_analytics.xcframework:
+total 8
+drwxr-xr-x  4 runner  staff  128 Dec  3 14:58 .
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  739 Dec  3 14:58 Info.plist
+drwxr-xr-x  3 runner  staff   96 Dec  3 14:58 ios-arm64
+
+/Users/runner/hh_analytics/hh_analytics.xcframework/ios-arm64:
+total 136
+drwxr-xr-x  3 runner  staff     96 Dec  3 14:58 .
+drwxr-xr-x  4 runner  staff    128 Dec  3 14:58 ..
+-rw-r--r--  1 runner  staff  67976 Dec  3 14:58 libhh_analytics.arm64-ios.release.a

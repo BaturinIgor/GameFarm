@@ -1,0 +1,253 @@
+::warning::`$HOMEBREW_NO_INSTALLED_DEPENDENTS_CHECK` is set: not checking for outdated%0Adependents or dependents with broken linkage!%0A
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest vorbis-tools (1.4.3)
+[34m==>[0m [1mWould install 1 formula:[0m
+vorbis-tools 1.4.3 (138.3KB)
+[34m==>[0m [1mWould install 4 dependencies for vorbis-tools:[0m
+libogg     1.3.6
+flac       1.5.0
+libao      1.2.2
+libvorbis  1.3.7
+[32m==>[0m [1mFetching downloads for: [32mvorbis-tools[39m[0m
+✔︎ Bottle Manifest libogg (1.3.6)
+✔︎ Bottle Manifest flac (1.5.0)
+✔︎ Bottle Manifest libao (1.2.2)
+✔︎ Bottle Manifest libvorbis (1.3.7)
+✔︎ Bottle flac (1.5.0)
+✔︎ Bottle vorbis-tools (1.4.3)
+✔︎ Bottle libao (1.2.2)
+✔︎ Bottle libvorbis (1.3.7)
+✔︎ Bottle libogg (1.3.6)
+[32m==>[0m [1mInstalling dependencies for vorbis-tools:[0m [32mlibogg[39m, [32mflac[39m, [32mlibao[39m and [32mlibvorbis[39m[0m
+[32m==>[0m [1mInstalling vorbis-tools dependency: [32mlibogg[39m (1.3.6)[0m
+[34m==>[0m [1mPouring libogg--1.3.6.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/libogg/1.3.6: 103 files, 531.9KB
+[32m==>[0m [1mInstalling vorbis-tools dependency: [32mflac[39m (1.5.0)[0m
+[34m==>[0m [1mPouring flac--1.5.0.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/flac/1.5.0: 40 files, 1.9MB
+[32m==>[0m [1mInstalling vorbis-tools dependency: [32mlibao[39m (1.2.2)[0m
+[34m==>[0m [1mPouring libao--1.2.2.arm64_tahoe.bottle.3.tar.gz[0m
+🍺  /opt/homebrew/Cellar/libao/1.2.2: 56 files, 322.1KB
+[32m==>[0m [1mInstalling vorbis-tools dependency: [32mlibvorbis[39m (1.3.7)[0m
+[34m==>[0m [1mPouring libvorbis--1.3.7.arm64_tahoe.bottle.1.tar.gz[0m
+🍺  /opt/homebrew/Cellar/libvorbis/1.3.7: 158 files, 2.4MB
+[32m==>[0m [1mInstalling [32mvorbis-tools[39m[0m
+[34m==>[0m [1mPouring vorbis-tools--1.4.3.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/vorbis-tools/1.4.3: 20 files, 567.3KB
+python: /opt/homebrew/bin/python3 Python 3.15.2
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+WARNING: Unknown WAV surround channel mask: 4
+blindly mapping speakers using default SMPTE/ITU ordering.
+Skipping chunk of type "FLLR", length 4020
+*** WARNING : deprecated key derivation used.
+Using -iter or -pbkdf2 would be better.
+layouts:       72, strings:       17, sprites:      680, audio:       79 (afconvert), splash: yes

@@ -1,0 +1,30 @@
+/Users/runner/work/_temp/firebase-fetch/Firebase.zip: OK
+Firebase Analytics подключён (com.personal.gamefarm).
+== godot/ios/plugins/analytics
+[config]
+name="Analytics"
+binary="bin/hh_analytics.xcframework"
+use_swift_runtime=true
+
+initialization="register_hh_analytics_types"
+deinitialization="unregister_hh_analytics_types"
+
+[dependencies]
+linked=["frameworks/FirebaseAnalytics.xcframework", "frameworks/FirebaseCore.xcframework", "frameworks/FirebaseCoreInternal.xcframework", "frameworks/FirebaseInstallations.xcframework", "frameworks/GoogleAppMeasurement.xcframework", "frameworks/GoogleUtilities.xcframework", "frameworks/FBLPromises.xcframework", "frameworks/nanopb.xcframework"]
+embedded=[]
+system=["StoreKit.framework", "SystemConfiguration.framework", "Security.framework", "Network.framework"]
+capabilities=[]
+files=["resources/nanopb_Privacy.bundle", "resources/FirebaseInstallations_Privacy.bundle", "resources/FBLPromises_Privacy.bundle", "resources/FirebaseCore_Privacy.bundle", "resources/FirebaseCoreInternal_Privacy.bundle", "resources/GoogleUtilities_Privacy.bundle", "resources/GoogleService-Info.plist"]
+linker_flags=["-ObjC", "-lc++", "-lsqlite3", "-lz"]
+
+[plist]
+FIREBASE_ANALYTICS_COLLECTION_ENABLED:boolean=false
+FirebaseAppDelegateProxyEnabled:boolean=false
+FirebaseAutomaticScreenReportingEnabled:boolean=false
+GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS:boolean=false
+GOOGLE_ANALYTICS_IDFV_COLLECTION_ENABLED:boolean=false
+GOOGLE_ANALYTICS_REGISTRATION_WITH_AD_NETWORK_ENABLED:boolean=false
+4.0K	godot/ios/plugins/analytics/analytics.gdip
+ 52K	godot/ios/plugins/analytics/resources
+ 72K	godot/ios/plugins/analytics/bin
+6.5M	godot/ios/plugins/analytics/frameworks
