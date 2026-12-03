@@ -1,7 +1,7 @@
 #!/bin/bash
 # Собирает плагины iOS под Godot $GODOT_VERSION для iPhone (arm64, release): из godot-ios-plugins
 # inappstore (StoreKit), icloud (сохранение в iCloud) и gamecenter (достижения и таблицы лидеров),
-# и свой localnotify (локальные уведомления, исходники в tools/ios_plugins/localnotify).
+# и свои localnotify (локальные уведомления) и appshare (окно оценки и «Поделиться»), исходники в tools/ios_plugins.
 # Каждый кладётся в папку $1/<плагин>: <плагин>.xcframework и .gdip. Нужен macOS с Xcode.
 # С папкой $2 там же собирает наш плагин статистики (tools/analytics/godot_plugin, синглтон HHAnalytics)
 # в $2/hh_analytics.xcframework: ему нужны те же заголовки движка.
@@ -16,7 +16,7 @@ V="${GODOT_VERSION:-4.5.1}"
 PLUGINS_SHA="caafb2c7fbfb5c72a64f163c76449274fa49abaa"
 W="${RUNNER_TEMP:-/tmp}/ios-plugins-build"
 SRC="$(cd "$(dirname "$0")" && pwd)/ios_plugins"
-PLUGINS="inappstore icloud gamecenter localnotify"
+PLUGINS="inappstore icloud gamecenter localnotify appshare"
 mkdir -p "$OUT" && OUT="$(cd "$OUT" && pwd)"
 
 rm -rf "$W" && mkdir -p "$W" && cd "$W"

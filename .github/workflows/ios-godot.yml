@@ -189,7 +189,7 @@ jobs:
         run: |
           set -e
           mkdir -p godot/ios/plugins
-          for p in inappstore icloud gamecenter localnotify; do
+          for p in inappstore icloud gamecenter localnotify appshare; do
             rm -rf "godot/ios/plugins/$p"
             cp -R "$HOME/ios-plugins/$p" "godot/ios/plugins/$p"
           done
@@ -284,7 +284,7 @@ jobs:
           test -d build-ios/HarvestHollow.xcodeproj || { echo "::error::Godot did not export the Xcode project"; exit 1; }
           grep -q "inappstore" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::Плагин InAppStore не попал в проект"; exit 1; }
           grep -q "GoogleMobileAds" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::AdMob не попал в проект"; exit 1; }
-          for p in icloud gamecenter localnotify; do
+          for p in icloud gamecenter localnotify appshare; do
             grep -q "$p.xcframework" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::Плагин $p не попал в проект"; exit 1; }
           done
           grep -q "FirebaseAnalytics" build-ios/HarvestHollow.xcodeproj/project.pbxproj || { echo "::error::Статистика (Firebase) не попала в проект"; exit 1; }

@@ -101,6 +101,8 @@ func _build_reveal(area: Vector2) -> void:
 		_reveal.add_child(_center(L.t("hatch.shiny"), 15, Animals.SHINY_TINT.lightened(0.3)))
 	if Animals.is_hybrid(id):
 		_reveal.add_child(_center(L.t("hatch.hybrid"), 13, Color(1.0, 0.86, 0.35)))
+	if Social.LIVE and Social.hatch_shareable(result):
+		_reveal.add_child(Social.share_button("hatch", L.t("share.hatch", [Animals.name_of(id)])))
 	_reveal.add_child(_center(L.t("chest.tapClose"), 12, Color(1, 1, 1, 0.7)))
 
 

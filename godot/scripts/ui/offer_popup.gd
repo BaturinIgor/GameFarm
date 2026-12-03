@@ -30,6 +30,7 @@ static func check() -> void:
 		return
 	var offer: Dictionary = Game.shop.new_offers()[0]
 	Game.shop.note_popup_shown(offer["id"])
+	Analytics.log_event("offer_shown", {"offer": str(offer["product"])})
 	var popup := OfferPopup.new()
 	popup.product = offer["product"]
 	current = popup
