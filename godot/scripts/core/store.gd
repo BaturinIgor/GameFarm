@@ -68,6 +68,7 @@ static func buy(product: String) -> void:
 		Game.show_toast("px:potion", L.t("shop.unavailable" if err == ERR_UNAVAILABLE else "shop.error"))
 		return
 	busy = key
+	Analytics.purchase_started(key)
 	Game.changed.emit()
 
 
@@ -116,9 +117,11 @@ static func _handle(e: Dictionary) -> void:
 					Game.premium.grant(pid, str(e.get("transaction_id", "")))
 					Game.save_now()
 					_plugin().finish_transaction(pid)
+					Analytics.purchase_completed(pid)
 					_done(pid)
 				"error":
 					Game.show_toast("px:potion", L.t("shop.error"))
+					Analytics.purchase_failed(pid)
 					_done(pid)
 				"progress":
 					# 4 - ждёт разрешения родителей (Попросить купить): кнопку освобождаем

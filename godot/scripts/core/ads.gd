@@ -122,6 +122,7 @@ static func _on_closed(_uid: int) -> void:
 static func _on_show_failed(_uid: int, _err: Dictionary) -> void:
 	_earned = false
 	Game.show_toast("px:potion", L.t("ads.notReady"))
+	Analytics.ad("failed")
 	_finish()
 
 
@@ -133,6 +134,7 @@ static func _finish() -> void:
 	var cb := _on_reward
 	_on_reward = Callable()
 	if _earned and cb.is_valid():
+		Analytics.ad("rewarded")
 		cb.call()
 	_earned = false
 	Game.changed.emit()
@@ -149,6 +151,7 @@ static func show_rewarded(on_reward: Callable) -> void:
 		return
 	if _ad < 0:
 		Game.show_toast("px:potion", L.t("ads.notReady"))
+		Analytics.ad("not_ready")
 		_retry_at = 0.0
 		_load()
 		return
@@ -159,6 +162,7 @@ static func show_rewarded(on_reward: Callable) -> void:
 	_on_reward = on_reward
 	_muted_before = AudioServer.is_bus_mute(0)
 	AudioServer.set_bus_mute(0, true)
+	Analytics.ad("shown")
 	_s("PoingGodotAdMobRewardedAd").show(uid)
 
 

@@ -77,6 +77,8 @@ func _ready() -> void:
 	_bottom.modulate.a = 0.0
 	col.add_child(_bottom)
 	_bottom.add_child(_center_label(L.t("chest.tapClose"), 12, Color(1, 1, 1, 0.7)))
+	if Social.LIVE and Social.chest_shareable(_best):
+		_bottom.add_child(Social.share_button("chest", L.t("share.chest")))
 	var more := Game.chests.keys(Chests.key_of(chest))
 	if more > 0:
 		var again := UiKit.button(L.t("chest.again", [more]), "orange", 14, true)
