@@ -29,6 +29,14 @@ def log(msg):
     print(msg, flush=True)
 
 
+def store_version(v):
+    """1.1.0 -> 1.1: в App Store Connect версии без хвостовых нулей (1.0 продаётся как «1.0»)."""
+    parts = v.split(".")
+    while len(parts) > 2 and parts[-1] == "0":
+        parts.pop()
+    return ".".join(parts)
+
+
 def find_app():
     apps = A.call("GET", f"/v1/apps?filter[bundleId]={A.BUNDLE}")["data"]
     if not apps:
@@ -40,14 +48,14 @@ def find_app():
 def ensure_version(app_id, version):
     vers = A.get_all(f"/v1/apps/{app_id}/appStoreVersions?filter[platform]=IOS&limit=50")
     for v in vers:
-        if v["attributes"]["versionString"] == version:
+        if store_version(v["attributes"]["versionString"]) == store_version(version):
             log(f"Версия {version}: {v['attributes'].get('appStoreState')}")
             return v["id"], v["attributes"].get("appStoreState")
     log(f"Версия {version}: создаю")
     if DRY:
         return None, "NEW"
     r = A.call("POST", "/v1/appStoreVersions", {"data": {"type": "appStoreVersions",
-               "attributes": {"platform": "IOS", "versionString": version},
+               "attributes": {"platform": "IOS", "versionString": store_version(version)},
                "relationships": {"app": A.rel("apps", app_id)}}})
     return r["data"]["id"], "PREPARE_FOR_SUBMISSION"
 
@@ -146,14 +154,15 @@ def replace_screenshots(locs, shots_dir):
 # ---------- 4. сборка ----------
 def attach_build(app_id, version_id, version, wait_min):
     deadline = time.time() + wait_min * 60
+    names = sorted({version, store_version(version)})
     while True:
-        builds = A.call("GET", f"/v1/builds?filter[app]={app_id}&filter[preReleaseVersion.version]={version}"
+        builds = A.call("GET", f"/v1/builds?filter[app]={app_id}&filter[preReleaseVersion.version]={','.join(names)}"
                         f"&sort=-uploadedDate&limit=5")["data"]
         valid = [b for b in builds if b["attributes"].get("processingState") == "VALID" and not b["attributes"].get("expired")]
         if valid:
             b = valid[0]
             log(f"Сборка {version} ({b['attributes']['version']}): прикрепляю")
-            if not DRY:
+            if not DRY and version_id:
                 A.call("PATCH", f"/v1/appStoreVersions/{version_id}/relationships/build",
                        {"data": {"type": "builds", "id": b["id"]}})
             return b

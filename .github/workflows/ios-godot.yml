@@ -132,7 +132,9 @@ jobs:
             printf '%s' "$ASC_KEY_P8" | base64 --decode > "$KEY"
           fi
           V=$(sed -n 's/^application\/short_version="\(.*\)"/\1/p' godot/export_presets.cfg | head -1)
-          V_="${V//./_}"
+          # 1.1.0 -> 1_1: файлы данных выпуска без хвостовых нулей, как версия в App Store Connect
+          VS=$(printf '%s' "$V" | sed -E 's/^([0-9]+\.[0-9]+)(\.0)+$/\1/')
+          V_="${VS//./_}"
           cd tools/appstore
           python3 asc_release.py --issuer "$ASC_ISSUER_ID" --key-id "$ASC_KEY_ID" --key "$KEY" --version "$V" \
             --whatsnew "whatsnew_$V_.json" --shots "screenshots_$V_" --iaps "$(cat "release_iaps_$V_.txt" 2>/dev/null || true)" \
