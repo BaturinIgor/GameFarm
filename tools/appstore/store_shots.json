@@ -1,0 +1,14 @@
+{
+ "shots": [
+  {"file": "2_walk", "color": "#4a9a3c", "en": "Build your cozy farm", "ru": "Построй уютную ферму"},
+  {"file": "8_hatch_reveal", "color": "#7a4fc4", "en": "Hatch rare animals", "ru": "Выводи редких зверей"},
+  {"file": "6_chest_open10", "color": "#c98a1b", "en": "Open treasure chests", "ru": "Открывай сундуки с сокровищами"},
+  {"file": "10_race_mid", "color": "#2a8fb0", "en": "Race players online", "ru": "Гонки с игроками онлайн"},
+  {"file": "9_arena_fight", "color": "#c0453a", "en": "Win the Animal Tournament", "ru": "Побеждай в Турнире зверей"},
+  {"file": "7_mine_board", "color": "#5d4b8a", "en": "Dig the Deep Mine", "ru": "Копай Шахту Глубин"},
+  {"file": "6_events", "color": "#d9772b", "en": "New events every week", "ru": "Новые ивенты каждую неделю"},
+  {"file": "6_story", "color": "#3b5bb5", "en": "Uncover the Hearts of the Land", "ru": "Раскрой тайну Сердец земли"},
+  {"file": "6_animals", "color": "#6aa33a", "en": "Take animals on adventures", "ru": "Бери зверей в походы"},
+  {"file": "6_wardrobe", "color": "#c2508a", "en": "Dress up your farmer", "ru": "Наряжай своего фермера"}
+ ]
+}
