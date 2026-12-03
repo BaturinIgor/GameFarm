@@ -119,7 +119,11 @@ def replace_screenshots(locs, shots_dir):
     by_locale = {os.path.basename(d): sorted(glob.glob(os.path.join(d, "*.png")))
                  for d in glob.glob(os.path.join(shots_dir, "*")) if os.path.isdir(d)}
     if "en-US" not in by_locale or not by_locale["en-US"]:
-        sys.exit(f"Нет скриншотов в {shots_dir}/en-US")
+        if DRY:
+            log(f"  Скриншотов в {shots_dir}/en-US пока нет: проверяю только наборы")
+            by_locale["en-US"] = []
+        else:
+            sys.exit(f"Нет скриншотов в {shots_dir}/en-US")
     for loc in locs:
         locale = loc["attributes"]["locale"]
         own = by_locale.get(locale)

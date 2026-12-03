@@ -44,6 +44,10 @@ on:
         description: "Вместе с выпуском отправить версию на ревью"
         type: boolean
         default: false
+      dry_run:
+        description: "Выпуск вхолостую: только показать, что будет сделано"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -132,7 +136,7 @@ jobs:
           cd tools/appstore
           python3 asc_release.py --issuer "$ASC_ISSUER_ID" --key-id "$ASC_KEY_ID" --key "$KEY" --version "$V" \
             --whatsnew "whatsnew_$V_.json" --shots "screenshots_$V_" --iaps "$(cat "release_iaps_$V_.txt" 2>/dev/null || true)" \
-            ${{ inputs.submit && '--submit' || '' }}
+            ${{ inputs.submit && '--submit' || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}
           rm -f "$KEY"
 
   build:
