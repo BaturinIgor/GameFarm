@@ -2194,6 +2194,8 @@
  "settings.cloud": "Sao lưu lên iCloud",
  "settings.cloud.copy": "Trên iCloud: cấp {0}, {1}",
  "settings.cloud.hint": "Tiến trình chuyển sang iPhone hoặc iPad khác dùng cùng Apple ID",
+ "settings.analytics": "Thống kê ẩn danh",
+ "settings.analytics.hint": "Giúp cải thiện trò chơi: cấp độ, màn hình và giao dịch mua, không có tên hay ID quảng cáo.",
  "settings.dialogs": "Hội thoại dân làng",
  "settings.dialogs.hint": "Cửa sổ kể chuyện của dân làng. Tắt đi thì nhiệm vụ cốt truyện vẫn còn.",
  "settings.language": "Ngôn ngữ",

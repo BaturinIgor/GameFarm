@@ -2194,6 +2194,8 @@
  "settings.cloud": "Cadangan ke iCloud",
  "settings.cloud.copy": "Di iCloud: level {0}, {1}",
  "settings.cloud.hint": "Progres pindah ke iPhone atau iPad lain dengan Apple ID yang sama",
+ "settings.analytics": "Statistik anonim",
+ "settings.analytics.hint": "Membantu memperbaiki game: level, layar, dan pembelian, tanpa nama atau ID iklan.",
  "settings.dialogs": "Dialog warga",
  "settings.dialogs.hint": "Jendela cerita warga. Jika dimatikan, tugas cerita tetap ada.",
  "settings.language": "Bahasa",

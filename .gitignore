@@ -8,3 +8,4 @@ build.log
 build/
 godot/ios/plugins/
 marketing/accounts.json
+tools/analytics/GoogleService-Info.plist

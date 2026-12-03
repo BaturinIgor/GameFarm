@@ -2194,6 +2194,8 @@
  "settings.cloud": "Sicherung in iCloud",
  "settings.cloud.copy": "In iCloud: Level {0}, {1}",
  "settings.cloud.hint": "Der Fortschritt wandert auf ein anderes iPhone oder iPad mit derselben Apple-ID",
+ "settings.analytics": "Anonyme Statistik",
+ "settings.analytics.hint": "Hilft, das Spiel zu verbessern: Stufen, Bildschirme und Käufe, ohne Namen oder Werbe-ID.",
  "settings.dialogs": "Dialoge der Dorfbewohner",
  "settings.dialogs.hint": "Fenster mit den Geschichten der Bewohner. Ausgeschaltet bleiben die Story-Aufgaben.",
  "settings.language": "Sprache",

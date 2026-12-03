@@ -95,6 +95,8 @@ func _ready() -> void:
 	Notify.setup(self)
 	# Game Center: вход, достижения и таблицы лидеров
 	GCenter.setup(self)
+	# Статистика (только версия из App Store, плагин HHAnalytics)
+	Analytics.setup(self)
 
 
 func emit_event(name: String, data := {}) -> void:

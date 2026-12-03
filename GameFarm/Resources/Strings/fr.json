@@ -2194,6 +2194,8 @@
  "settings.cloud": "Copie dans iCloud",
  "settings.cloud.copy": "Dans iCloud : niveau {0}, {1}",
  "settings.cloud.hint": "La progression passe sur un autre iPhone ou iPad avec le même identifiant Apple",
+ "settings.analytics": "Statistiques anonymes",
+ "settings.analytics.hint": "Aide à améliorer le jeu : niveaux, écrans et achats, sans votre nom ni identifiant publicitaire.",
  "settings.dialogs": "Dialogues des villageois",
  "settings.dialogs.hint": "Fenêtres avec les histoires des villageois. Désactivées, les quêtes de l'histoire restent.",
  "settings.language": "Langue",

@@ -2194,6 +2194,8 @@
  "settings.cloud": "Cópia no iCloud",
  "settings.cloud.copy": "No iCloud: nível {0}, {1}",
  "settings.cloud.hint": "O progresso passa para outro iPhone ou iPad com o mesmo ID Apple",
+ "settings.analytics": "Estatísticas anônimas",
+ "settings.analytics.hint": "Ajuda a melhorar o jogo: níveis, telas e compras, sem seu nome nem ID de publicidade.",
  "settings.dialogs": "Diálogos dos moradores",
  "settings.dialogs.hint": "Janelas com as histórias dos moradores. Desligados, as tarefas da história continuam.",
  "settings.language": "Idioma",

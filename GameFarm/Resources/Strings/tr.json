@@ -2194,6 +2194,8 @@
  "settings.cloud": "iCloud'a yedekle",
  "settings.cloud.copy": "iCloud'da: seviye {0}, {1}",
  "settings.cloud.hint": "İlerleme aynı Apple Kimliğiyle başka bir iPhone veya iPad'e geçer",
+ "settings.analytics": "Anonim istatistikler",
+ "settings.analytics.hint": "Oyunu geliştirmeye yardımcı olur: seviyeler, ekranlar ve satın almalar; adın ve reklam kimliğin olmadan.",
  "settings.dialogs": "Köylü diyalogları",
  "settings.dialogs.hint": "Köylülerin hikâyelerini gösteren pencereler. Kapalıyken hikâye görevleri kalır.",
  "settings.language": "Dil",

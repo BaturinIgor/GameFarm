@@ -2194,6 +2194,8 @@
  "settings.cloud": "สำรองไว้ใน iCloud",
  "settings.cloud.copy": "ใน iCloud: เลเวล {0}, {1}",
  "settings.cloud.hint": "ความคืบหน้าย้ายไป iPhone หรือ iPad อีกเครื่องที่ใช้ Apple ID เดียวกัน",
+ "settings.analytics": "สถิติแบบไม่ระบุตัวตน",
+ "settings.analytics.hint": "ช่วยปรับปรุงเกม: เลเวล หน้าจอ และการซื้อ โดยไม่มีชื่อหรือ ID โฆษณา",
  "settings.dialogs": "บทสนทนาชาวบ้าน",
  "settings.dialogs.hint": "หน้าต่างเรื่องราวของชาวบ้าน ถ้าปิด ภารกิจเนื้อเรื่องยังอยู่",
  "settings.language": "ภาษา",

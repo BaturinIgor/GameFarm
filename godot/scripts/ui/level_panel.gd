@@ -552,6 +552,10 @@ func _settings() -> void:
 				if on:
 					Cloud.upload(true)))
 		_cloud_row(cloud)
+	# Статистика: выключатель есть только там, где она работает (версия из App Store)
+	if Analytics.available():
+		game.add_child(_switch_row(L.t("settings.analytics"), L.t("settings.analytics.hint"), Settings.analytics(),
+			func(on: bool) -> void: Analytics.set_enabled(on)))
 	# Внешний вид
 	section_title(L.t("settings.section.look"))
 	var look := card()

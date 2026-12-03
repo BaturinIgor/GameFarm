@@ -2194,6 +2194,8 @@
  "settings.cloud": "iCloudにバックアップ",
  "settings.cloud.copy": "iCloud：レベル{0}、{1}",
  "settings.cloud.hint": "同じApple IDの別のiPhoneやiPadに進行状況が引き継がれます",
+ "settings.analytics": "匿名の統計",
+ "settings.analytics.hint": "ゲーム改善に役立ちます：レベル、画面、購入のみ。名前や広告IDは送りません。",
  "settings.dialogs": "村人の会話",
  "settings.dialogs.hint": "村人の物語の画面です。オフでもストーリーの課題は残ります。",
  "settings.language": "言語",

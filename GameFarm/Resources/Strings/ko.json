@@ -2194,6 +2194,8 @@
  "settings.cloud": "iCloud에 백업",
  "settings.cloud.copy": "iCloud: 레벨 {0}, {1}",
  "settings.cloud.hint": "같은 Apple ID의 다른 iPhone이나 iPad로 진행 상황이 옮겨집니다",
+ "settings.analytics": "익명 통계",
+ "settings.analytics.hint": "게임 개선에 도움이 돼요: 레벨, 화면, 구매만 보내고 이름과 광고 ID는 보내지 않아요.",
  "settings.dialogs": "주민 대화",
  "settings.dialogs.hint": "주민 이야기 창이에요. 꺼도 스토리 임무는 남아요.",
  "settings.language": "언어",

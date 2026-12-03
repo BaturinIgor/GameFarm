@@ -2194,6 +2194,8 @@
  "settings.cloud": "備份到 iCloud",
  "settings.cloud.copy": "iCloud 中：等級 {0}，{1}",
  "settings.cloud.hint": "進度會同步到使用同一 Apple 帳號的其他 iPhone 或 iPad",
+ "settings.analytics": "匿名統計",
+ "settings.analytics.hint": "幫助改進遊戲：等級、畫面和購買，不含你的名字和廣告識別碼。",
  "settings.dialogs": "村民對話",
  "settings.dialogs.hint": "村民故事視窗。關閉後劇情任務仍保留。",
  "settings.language": "語言",

@@ -2194,6 +2194,8 @@
  "settings.cloud": "iCloud में बैकअप",
  "settings.cloud.copy": "iCloud में: लेवल {0}, {1}",
  "settings.cloud.hint": "प्रगति उसी Apple ID वाले दूसरे iPhone या iPad पर चली जाती है",
+ "settings.analytics": "गुमनाम आंकड़े",
+ "settings.analytics.hint": "गेम बेहतर बनाने में मदद: लेवल, स्क्रीन और खरीदारी, आपके नाम या विज्ञापन ID के बिना.",
  "settings.dialogs": "गाँववालों के संवाद",
  "settings.dialogs.hint": "गाँववालों की कहानियों वाली खिड़कियाँ। बंद करने पर कहानी के काम बने रहेंगे।",
  "settings.language": "भाषा",
