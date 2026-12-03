@@ -32,7 +32,7 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -173,7 +173,7 @@ jobs:
         run: |
           for lang in ${{ github.event.inputs.store_langs }}; do
             mkdir -p "shots/store/$lang"
-            timeout 300 xvfb-run -a -s "-screen 0 1290x2796x24" ~/godot-bin/godot --path godot \
+            timeout 1200 xvfb-run -a -s "-screen 0 1290x2796x24" ~/godot-bin/godot --path godot \
               --rendering-driver opengl3 --resolution 1290x2796 -- --shots "$GITHUB_WORKSPACE/shots/store/$lang" --lang "$lang" > "store_$lang.log" 2>&1 || true
             tail -5 "store_$lang.log"
             ls "shots/store/$lang" | head -100

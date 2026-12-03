@@ -36,6 +36,18 @@ on:
         description: "Только завести достижения и таблицы Game Center из tools/appstore/gamecenter/manifest.json (без сборки)"
         type: boolean
         default: false
+      release:
+        description: "Только выпуск (без сборки): «Что нового», скриншоты, сборка и покупки на странице версии (tools/appstore/asc_release.py)"
+        type: boolean
+        default: false
+      submit:
+        description: "Вместе с выпуском отправить версию на ревью"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Выпуск вхолостую: только показать, что будет сделано"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -99,8 +111,38 @@ jobs:
           python3 asc_gamecenter.py --issuer "$ASC_ISSUER_ID" --key-id "$ASC_KEY_ID" --key "$KEY"
           rm -f "$KEY"
 
+  # Выпуск версии через API: «Что нового», скриншоты App Store, сборка, Game Center и покупки,
+  # с submit - отправка на ревью. Версия - из export_presets.cfg, данные - в tools/appstore.
+  release:
+    if: inputs.release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release the version in App Store Connect
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          set -euo pipefail
+          KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
+          if printf '%s' "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then
+            printf '%s\n' "$ASC_KEY_P8" > "$KEY"
+          else
+            printf '%s' "$ASC_KEY_P8" | base64 --decode > "$KEY"
+          fi
+          V=$(sed -n 's/^application\/short_version="\(.*\)"/\1/p' godot/export_presets.cfg | head -1)
+          # 1.1.0 -> 1_1: файлы данных выпуска без хвостовых нулей, как версия в App Store Connect
+          VS=$(printf '%s' "$V" | sed -E 's/^([0-9]+\.[0-9]+)(\.0)+$/\1/')
+          V_="${VS//./_}"
+          cd tools/appstore
+          python3 asc_release.py --issuer "$ASC_ISSUER_ID" --key-id "$ASC_KEY_ID" --key "$KEY" --version "$V" \
+            --whatsnew "whatsnew_$V_.json" --shots "screenshots_$V_" --iaps "$(cat "release_iaps_$V_.txt" 2>/dev/null || true)" \
+            ${{ inputs.submit && '--submit' || '' }} ${{ inputs.dry_run && '--dry-run' || '' }}
+          rm -f "$KEY"
+
   build:
-    if: ${{ !inputs.iap && !inputs.gamecenter }}
+    if: ${{ !inputs.iap && !inputs.gamecenter && !inputs.release }}
     runs-on: macos-26
     timeout-minutes: 60
     steps:
